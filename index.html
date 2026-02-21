@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pro Trade Journal</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div id="login-container" class="center-box">
+<h2>Trade Journal Login</h2>
+<input type="email" id="email" placeholder="Email">
+<input type="password" id="password" placeholder="Password">
+<button onclick="login()">Login</button>
+<button onclick="register()">Register</button>
+</div>
+
+<div id="dashboard" class="hidden">
+<header>
+<h1>Pro Trade Journal</h1>
+<button onclick="logout()">Logout</button>
+</header>
+
+<section class="form-section">
+<h2>Add Trade</h2>
+<input type="date" id="date">
+<input type="text" id="pair" placeholder="Pair (XAUUSD)">
+<input type="number" id="risk" placeholder="Risk %">
+<input type="number" id="profit" placeholder="Profit/Loss">
+<input type="file" id="screenshot">
+<button onclick="addTrade()">Save Trade</button>
+</section>
+
+<section>
+<h2>Analytics</h2>
+<p id="stats"></p>
+<canvas id="equityChart"></canvas>
+</section>
+
+<section>
+<h2>Trades</h2>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Pair</th>
+<th>Risk %</th>
+<th>P/L</th>
+<th>Screenshot</th>
+<th>Delete</th>
+</tr>
+</thead>
+<tbody id="tradeTable"></tbody>
+</table>
+</section>
+
+<button onclick="exportCSV()">Export CSV</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

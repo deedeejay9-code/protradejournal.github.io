@@ -1,0 +1,46 @@
+body {
+background: #0f172a;
+color: #e2e8f0;
+font-family: Arial;
+margin: 0;
+padding: 20px;
+}
+
+.hidden { display:none; }
+
+header {
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+input, button {
+margin: 5px;
+padding: 10px;
+background: #1e293b;
+color: white;
+border: none;
+}
+
+button {
+cursor:pointer;
+background:#3b82f6;
+}
+
+table {
+width:100%;
+border-collapse: collapse;
+}
+
+th, td {
+border:1px solid #334155;
+padding:8px;
+}
+
+.center-box {
+max-width:300px;
+margin:auto;
+margin-top:100px;
+display:flex;
+flex-direction:column;
+}
